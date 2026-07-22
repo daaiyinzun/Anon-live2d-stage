@@ -1,0 +1,25 @@
+# 本机入口与私有运行配置
+*.lnk
+运行文件/assets-private/
+运行文件/docs/models/
+交付包/*private-preview*.zip
+
+# 源码目录内的私有资源、依赖和派生产物
+源码/anon-live2d-stage/assets-private/
+源码/anon-live2d-stage/node_modules/
+源码/anon-live2d-stage/.npm-cache/
+源码/anon-live2d-stage/.package-staging/
+源码/anon-live2d-stage/.desktop-staging/
+源码/anon-live2d-stage/docs/models/
+源码/anon-live2d-stage/docs/preview.png
+源码/anon-live2d-stage/docs/model-render.png
+源码/anon-live2d-stage/docs/model-selector.png
+源码/anon-live2d-stage/docs/acceptance-raw.json
+源码/*.zip
+
+# 本机更新日志和临时文件
+.local-update/
+*.log
+*.tmp
+backend.pid
+install-state.txt

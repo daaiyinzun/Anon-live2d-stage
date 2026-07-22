@@ -1,0 +1,1279 @@
+{
+  "schemaVersion": "anon.semantic-action-map/v1",
+  "generatedAt": "2026-07-19T09:08:29.588Z",
+  "actions": [
+    {
+      "id": "angry01",
+      "label": "生气1",
+      "motionGroup": "angry01",
+      "motionFile": "angry01.mtn",
+      "expressionId": "angry01",
+      "expressionFile": "angry01.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry01.mtn",
+        "生气1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "angry02",
+      "label": "生气2",
+      "motionGroup": "angry02",
+      "motionFile": "angry02.mtn",
+      "expressionId": "angry02",
+      "expressionFile": "angry02.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry02.mtn",
+        "生气2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "angry03",
+      "label": "生气3",
+      "motionGroup": "angry03",
+      "motionFile": "angry03.mtn",
+      "expressionId": "angry03",
+      "expressionFile": "angry03.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry03.mtn",
+        "生气3"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "angry04",
+      "label": "生气4",
+      "motionGroup": "angry04",
+      "motionFile": "angry04.mtn",
+      "expressionId": "angry04",
+      "expressionFile": "angry04.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry04.mtn",
+        "生气4"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "bye01",
+      "label": "挥别1",
+      "motionGroup": "bye01",
+      "motionFile": "bye01.mtn",
+      "expressionId": "bye01",
+      "expressionFile": "bye01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "bye01.mtn",
+        "挥别1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "cry01",
+      "label": "哭泣1",
+      "motionGroup": "cry01",
+      "motionFile": "cry01.mtn",
+      "expressionId": "cry01",
+      "expressionFile": "cry01.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "cry",
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "cry01.mtn",
+        "哭泣1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [
+        "celebrate",
+        "victory"
+      ],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "cry02",
+      "label": "哭泣2",
+      "motionGroup": "cry02",
+      "motionFile": "cry02.mtn",
+      "expressionId": "cry02",
+      "expressionFile": "cry02.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "cry",
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "cry02.mtn",
+        "哭泣2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [
+        "celebrate",
+        "victory"
+      ],
+      "durationMs": 5000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "gacha01",
+      "label": "惊喜抽取1",
+      "motionGroup": "gacha01",
+      "motionFile": "gacha01.mtn",
+      "mood": "surprised",
+      "intensity": 0.65,
+      "tags": [
+        "surprised",
+        "gacha"
+      ],
+      "aliases": [
+        "gacha01.mtn",
+        "惊喜抽取1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6400,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "idle01",
+      "label": "待机1",
+      "motionGroup": "idle01",
+      "motionFile": "idle01.mtn",
+      "expressionId": "idle01",
+      "expressionFile": "idle01.exp.json",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "idle01.mtn",
+        "待机1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": true,
+      "interruptible": true
+    },
+    {
+      "id": "kandou01",
+      "label": "感动1",
+      "motionGroup": "kandou01",
+      "motionFile": "kandou01.mtn",
+      "expressionId": "kandou01",
+      "expressionFile": "kandou01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kandou01.mtn",
+        "感动1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "kandou02",
+      "label": "感动2",
+      "motionGroup": "kandou02",
+      "motionFile": "kandou02.mtn",
+      "expressionId": "kandou02",
+      "expressionFile": "kandou02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kandou02.mtn",
+        "感动2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "kime01",
+      "label": "得意定格1",
+      "motionGroup": "kime01",
+      "motionFile": "kime01.mtn",
+      "expressionId": "kime01",
+      "expressionFile": "kime01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kime01.mtn",
+        "得意定格1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "kime02",
+      "label": "得意定格2",
+      "motionGroup": "kime02",
+      "motionFile": "kime02.mtn",
+      "expressionId": "kime02",
+      "expressionFile": "kime02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kime02.mtn",
+        "得意定格2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf_left01",
+      "label": "自然动作_left01",
+      "motionGroup": "nf_left01",
+      "motionFile": "nf_left01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf_left01.mtn",
+        "自然动作_left01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf_right01",
+      "label": "自然动作_right01",
+      "motionGroup": "nf_right01",
+      "motionFile": "nf_right01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf_right01.mtn",
+        "自然动作_right01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf01",
+      "label": "自然动作1",
+      "motionGroup": "nf01",
+      "motionFile": "nf01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf01.mtn",
+        "自然动作1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf02",
+      "label": "自然动作2",
+      "motionGroup": "nf02",
+      "motionFile": "nf02.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf02.mtn",
+        "自然动作2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf03",
+      "label": "自然动作3",
+      "motionGroup": "nf03",
+      "motionFile": "nf03.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf03.mtn",
+        "自然动作3"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf04",
+      "label": "自然动作4",
+      "motionGroup": "nf04",
+      "motionFile": "nf04.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf04.mtn",
+        "自然动作4"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nf05",
+      "label": "自然动作5",
+      "motionGroup": "nf05",
+      "motionFile": "nf05.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf05.mtn",
+        "自然动作5"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf_left01",
+      "label": "自然动作变体_left01",
+      "motionGroup": "nnf_left01",
+      "motionFile": "nnf_left01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf_left01.mtn",
+        "自然动作变体_left01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf_right01",
+      "label": "自然动作变体_right01",
+      "motionGroup": "nnf_right01",
+      "motionFile": "nnf_right01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf_right01.mtn",
+        "自然动作变体_right01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf01",
+      "label": "自然动作变体1",
+      "motionGroup": "nnf01",
+      "motionFile": "nnf01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf01.mtn",
+        "自然动作变体1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf02",
+      "label": "自然动作变体2",
+      "motionGroup": "nnf02",
+      "motionFile": "nnf02.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf02.mtn",
+        "自然动作变体2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf03",
+      "label": "自然动作变体3",
+      "motionGroup": "nnf03",
+      "motionFile": "nnf03.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf03.mtn",
+        "自然动作变体3"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6967,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf04",
+      "label": "自然动作变体4",
+      "motionGroup": "nnf04",
+      "motionFile": "nnf04.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf04.mtn",
+        "自然动作变体4"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "nnf05",
+      "label": "自然动作变体5",
+      "motionGroup": "nnf05",
+      "motionFile": "nnf05.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf05.mtn",
+        "自然动作变体5"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "sad01",
+      "label": "难过1",
+      "motionGroup": "sad01",
+      "motionFile": "sad01.mtn",
+      "expressionId": "sad01",
+      "expressionFile": "sad01.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "sad01.mtn",
+        "难过1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "sad02",
+      "label": "难过2",
+      "motionGroup": "sad02",
+      "motionFile": "sad02.mtn",
+      "expressionId": "sad02",
+      "expressionFile": "sad02.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "sad02.mtn",
+        "难过2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "serious01",
+      "label": "认真1",
+      "motionGroup": "serious01",
+      "motionFile": "serious01.mtn",
+      "expressionId": "serious01",
+      "expressionFile": "serious01.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "serious",
+        "thinking"
+      ],
+      "aliases": [
+        "serious01.mtn",
+        "认真1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "serious02",
+      "label": "认真2",
+      "motionGroup": "serious02",
+      "motionFile": "serious02.mtn",
+      "expressionId": "serious02",
+      "expressionFile": "serious02.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "serious",
+        "thinking"
+      ],
+      "aliases": [
+        "serious02.mtn",
+        "认真2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "shame01",
+      "label": "害羞1",
+      "motionGroup": "shame01",
+      "motionFile": "shame01.mtn",
+      "expressionId": "shame01",
+      "expressionFile": "shame01.exp.json",
+      "mood": "shy",
+      "intensity": 0.65,
+      "tags": [
+        "shy",
+        "bashful"
+      ],
+      "aliases": [
+        "shame01.mtn",
+        "害羞1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "shame02",
+      "label": "害羞2",
+      "motionGroup": "shame02",
+      "motionFile": "shame02.mtn",
+      "expressionId": "shame02",
+      "expressionFile": "shame02.exp.json",
+      "mood": "shy",
+      "intensity": 0.65,
+      "tags": [
+        "shy",
+        "bashful"
+      ],
+      "aliases": [
+        "shame02.mtn",
+        "害羞2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "smile01_ingameV2",
+      "label": "微笑1_ingameV2",
+      "motionGroup": "smile01_ingameV2",
+      "motionFile": "smile01_ingameV2.mtn",
+      "expressionId": "smile01",
+      "expressionFile": "smile01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile01_ingameV2.mtn",
+        "微笑1_ingameV2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "smile01",
+      "label": "微笑1",
+      "motionGroup": "smile01",
+      "motionFile": "smile01.mtn",
+      "expressionId": "smile01",
+      "expressionFile": "smile01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile01.mtn",
+        "微笑1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6400,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "smile02",
+      "label": "微笑2",
+      "motionGroup": "smile02",
+      "motionFile": "smile02.mtn",
+      "expressionId": "smile02",
+      "expressionFile": "smile02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile02.mtn",
+        "微笑2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "smile03",
+      "label": "微笑3",
+      "motionGroup": "smile03",
+      "motionFile": "smile03.mtn",
+      "expressionId": "smile03",
+      "expressionFile": "smile03.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile03.mtn",
+        "微笑3"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "smile04",
+      "label": "微笑4",
+      "motionGroup": "smile04",
+      "motionFile": "smile04.mtn",
+      "expressionId": "smile04",
+      "expressionFile": "smile04.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile04.mtn",
+        "微笑4"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "surprised01",
+      "label": "惊讶1",
+      "motionGroup": "surprised01",
+      "motionFile": "surprised01.mtn",
+      "expressionId": "surprised01",
+      "expressionFile": "surprised01.exp.json",
+      "mood": "surprised",
+      "intensity": 0.85,
+      "tags": [
+        "surprised",
+        "high-arousal"
+      ],
+      "aliases": [
+        "surprised01.mtn",
+        "惊讶1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "thinking01",
+      "label": "思考1",
+      "motionGroup": "thinking01",
+      "motionFile": "thinking01.mtn",
+      "expressionId": "thinking01",
+      "expressionFile": "thinking01.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking01.mtn",
+        "思考1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 10000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "thinking02",
+      "label": "思考2",
+      "motionGroup": "thinking02",
+      "motionFile": "thinking02.mtn",
+      "expressionId": "thinking02",
+      "expressionFile": "thinking02.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking02.mtn",
+        "思考2"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 10000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "thinking03",
+      "label": "思考3",
+      "motionGroup": "thinking03",
+      "motionFile": "thinking03.mtn",
+      "expressionId": "thinking03",
+      "expressionFile": "thinking03.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking03.mtn",
+        "思考3"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true
+    },
+    {
+      "id": "wink01",
+      "label": "眨眼1",
+      "motionGroup": "wink01",
+      "motionFile": "wink01.mtn",
+      "expressionId": "wink01",
+      "expressionFile": "wink01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive",
+        "cadence"
+      ],
+      "aliases": [
+        "wink01.mtn",
+        "眨眼1"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "modelDirectory": "D:\\your-private-model-directory",
+  "modelFile": "your-model.model.json",
+  "modelLabel": "本机私有 Live2D 模型",
+  "cubism2CoreUrl": "https://your-authorized-host/live2d.min.js",
+  "licenseState": "private_runtime_experiment",
+  "notice": "复制为 assets-private/model-manifest.private.json 后填写；不要把无授权模型或运行库加入公开包。"
+}

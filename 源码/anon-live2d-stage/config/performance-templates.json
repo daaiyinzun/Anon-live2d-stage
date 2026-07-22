@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "anon.performance-intent/v1",
+  "templates": {
+    "listening": { "phase": "listening", "motion": "thinking01", "expression": "thinking01" },
+    "thinking": { "phase": "thinking", "motion": "thinking02", "expression": "thinking02" },
+    "happy": { "emotion": "happy", "motionCandidates": ["smile01", "smile02", "smile03", "wink01"] },
+    "sad": { "emotion": "sad", "motionCandidates": ["sad01", "sad02", "cry01", "cry02"] },
+    "angry": { "emotion": "angry", "motionCandidates": ["angry01", "angry02", "angry03", "angry04"] },
+    "idle": { "emotion": "neutral", "motionCandidates": ["idle01", "nf01", "nnf01"] }
+  },
+  "fixedConflictRules": ["cry+celebrate", "cry+victory", "sad+celebrate", "sad+victory"]
+}

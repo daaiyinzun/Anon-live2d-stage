@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "anon.model-registry/v1",
+  "defaultModelId": "anon-model-01",
+  "models": [
+    {
+      "modelId": "anon-model-01",
+      "displayName": "爱音 · 当前私有模型",
+      "enabled": true,
+      "runtimeFamily": "cubism2",
+      "manifestUrl": "/api/models/anon-model-01/manifest",
+      "semanticMapUrl": "/config/models/anon-model-01/semantic-map.json",
+      "inventoryUrl": "/config/models/anon-model-01/inventory.json",
+      "hitAreasUrl": "/config/models/anon-model-01/hit-areas.json",
+      "capabilityMatrixUrl": "/config/models/anon-model-01/capability-matrix.json",
+      "auditUrl": "/config/models/anon-model-01/audit-summary.json",
+      "thumbnailUrl": "/private-thumbnails/anon-model-01.png",
+      "auditState": "private_runtime_experiment",
+      "capabilities": {
+        "motions": 43,
+        "expressions": 28,
+        "standardSemantics": 12,
+        "supportedSemantics": 12,
+        "coverage": 1,
+        "hitAreas": [
+          "头",
+          "双臂",
+          "上半身",
+          "下半身"
+        ]
+      }
+    },
+    {
+      "modelId": "anon-model-02",
+      "displayName": "爱音 · event 277 SR",
+      "enabled": true,
+      "runtimeFamily": "cubism2",
+      "manifestUrl": "/api/models/anon-model-02/manifest",
+      "semanticMapUrl": "/config/models/anon-model-02/semantic-map.json",
+      "inventoryUrl": "/config/models/anon-model-02/inventory.json",
+      "hitAreasUrl": "/config/models/anon-model-02/hit-areas.json",
+      "capabilityMatrixUrl": "/config/models/anon-model-02/capability-matrix.json",
+      "auditUrl": "/config/models/anon-model-02/audit-summary.json",
+      "thumbnailUrl": "/private-thumbnails/anon-model-02.png",
+      "auditState": "private_runtime_experiment",
+      "capabilities": {
+        "motions": 41,
+        "expressions": 28,
+        "standardSemantics": 12,
+        "supportedSemantics": 12,
+        "coverage": 1,
+        "hitAreas": [
+          "头",
+          "双臂",
+          "上半身",
+          "下半身"
+        ]
+      }
+    },
+    {
+      "modelId": "anon-model-03",
+      "displayName": "爱音 · event 253 UR",
+      "enabled": true,
+      "runtimeFamily": "cubism2",
+      "manifestUrl": "/api/models/anon-model-03/manifest",
+      "semanticMapUrl": "/config/models/anon-model-03/semantic-map.json",
+      "inventoryUrl": "/config/models/anon-model-03/inventory.json",
+      "hitAreasUrl": "/config/models/anon-model-03/hit-areas.json",
+      "capabilityMatrixUrl": "/config/models/anon-model-03/capability-matrix.json",
+      "auditUrl": "/config/models/anon-model-03/audit-summary.json",
+      "thumbnailUrl": "/private-thumbnails/anon-model-03.png",
+      "auditState": "private_runtime_experiment",
+      "capabilities": {
+        "motions": 43,
+        "expressions": 28,
+        "standardSemantics": 12,
+        "supportedSemantics": 12,
+        "coverage": 1,
+        "hitAreas": [
+          "头",
+          "双臂",
+          "上半身",
+          "下半身"
+        ]
+      }
+    },
+    {
+      "modelId": "anon-model-04",
+      "displayName": "爱音 · 默认演出服",
+      "enabled": true,
+      "runtimeFamily": "cubism2",
+      "manifestUrl": "/api/models/anon-model-04/manifest",
+      "semanticMapUrl": "/config/models/anon-model-04/semantic-map.json",
+      "inventoryUrl": "/config/models/anon-model-04/inventory.json",
+      "hitAreasUrl": "/config/models/anon-model-04/hit-areas.json",
+      "capabilityMatrixUrl": "/config/models/anon-model-04/capability-matrix.json",
+      "auditUrl": "/config/models/anon-model-04/audit-summary.json",
+      "thumbnailUrl": "/private-thumbnails/anon-model-04.png",
+      "auditState": "private_runtime_experiment",
+      "capabilities": {
+        "motions": 41,
+        "expressions": 28,
+        "standardSemantics": 12,
+        "supportedSemantics": 12,
+        "coverage": 1,
+        "hitAreas": [
+          "头",
+          "双臂",
+          "上半身",
+          "下半身"
+        ]
+      }
+    }
+  ],
+  "notice": "示例注册表不包含本机绝对路径或私有模型字节；运行时 manifest 由宿主私有配置提供。"
+}

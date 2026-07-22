@@ -1,0 +1,560 @@
+{
+  "generatedAt": "2026-07-22T16:03:40.424Z",
+  "modelId": "anon-model-02",
+  "status": "passed",
+  "switchResult": {
+    "ok": true,
+    "phase": "succeeded",
+    "requestId": 2,
+    "activeModelId": "anon-model-02",
+    "targetModelId": "anon-model-02",
+    "elapsedMs": 373,
+    "fallbackKept": false
+  },
+  "cubismVersion": "Cubism 2",
+  "auditState": "private_runtime_experiment",
+  "inventory": {
+    "motions": 41,
+    "expressions": 28,
+    "textures": 2
+  },
+  "standardSemanticCoverage": 1,
+  "motionPreview": {
+    "total": 41,
+    "failed": []
+  },
+  "expressionPreview": {
+    "total": 28,
+    "failed": []
+  },
+  "hitAreas": {
+    "physicalHits": {
+      "头": {
+        "area": "头",
+        "rawIds": [
+          "头"
+        ],
+        "point": [
+          377.96460133789066,
+          191.92135933203124
+        ]
+      },
+      "双臂": {
+        "area": "双臂",
+        "rawIds": [
+          "双臂"
+        ],
+        "point": [
+          276.4948806860352,
+          520.3613868691407
+        ]
+      },
+      "上半身": {
+        "area": "上半身",
+        "rawIds": [],
+        "point": [
+          377.99999999999994,
+          386.5712000000001
+        ]
+      },
+      "下半身": {
+        "area": "下半身",
+        "rawIds": [],
+        "point": [
+          377.99999999999994,
+          545.1056000000001
+        ]
+      }
+    },
+    "exactDrawableHits": {
+      "头": 1,
+      "双臂": 1,
+      "上半身": 0,
+      "下半身": 0
+    },
+    "fallbackAvailable": true
+  },
+  "canvas": {
+    "before": {
+      "bitmap": [
+        756,
+        718
+      ],
+      "css": [
+        756,
+        718
+      ],
+      "fit": {
+        "container": [
+          756,
+          718
+        ],
+        "original": [
+          2000,
+          2500
+        ],
+        "scale": 0.264224,
+        "position": [
+          378,
+          373.36
+        ],
+        "rendered": [
+          528.448,
+          660.5600000000001
+        ],
+        "bounds": [
+          113.77600000000001,
+          43.079999999999984,
+          528.4479999999999,
+          660.5600000000002
+        ],
+        "visible": true,
+        "renderable": true,
+        "alpha": 1,
+        "worldAlpha": 1
+      },
+      "hitAreas": [
+        {
+          "id": "D_PSD.00",
+          "name": "头",
+          "index": 122,
+          "drawableExists": true,
+          "bounds": {
+            "x": 746.4027099609375,
+            "y": 304.02569580078125,
+            "width": 506.9266357421875,
+            "height": 518.5787353515625
+          },
+          "centerCanvas": [
+            377.96460133789066,
+            191.92135933203124
+          ]
+        },
+        {
+          "id": "D_PSD3.06",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.09",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.59",
+          "name": "双臂",
+          "index": 154,
+          "drawableExists": true,
+          "bounds": {
+            "x": 487.1512145996094,
+            "y": 1521.8621826171875,
+            "width": 257.3713073730469,
+            "height": 568.9783935546875
+          },
+          "centerCanvas": [
+            276.4948806860352,
+            520.3613868691407
+          ]
+        },
+        {
+          "id": "D_PSD1.61",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.07",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.16",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.60",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.101",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.62",
+          "name": "身体",
+          "index": 230,
+          "drawableExists": true,
+          "bounds": {
+            "x": 734.97412109375,
+            "y": 942.1966552734375,
+            "width": 531.5860595703125,
+            "height": 330.10205078125
+          },
+          "centerCanvas": [
+            378.20269967382814,
+            335.64141117578123
+          ]
+        },
+        {
+          "id": "D_PSD4.12",
+          "name": "身体",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.64",
+          "name": "身体",
+          "index": 172,
+          "drawableExists": true,
+          "bounds": {
+            "x": 1417.4056396484375,
+            "y": 2010.8201904296875,
+            "width": 166.5408935546875,
+            "height": 308.4395751953125
+          },
+          "centerCanvas": [
+            510.2906382597657,
+            615.1355231542968
+          ]
+        },
+        {
+          "id": "D_PSD5.10",
+          "name": "身体",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        }
+      ],
+      "pose": {
+        "baseline": {
+          "PARAM_POSITION_X": 0,
+          "PARAM_POSITION_Y": 0
+        },
+        "current": {
+          "PARAM_POSITION_X": 0,
+          "PARAM_POSITION_Y": 0
+        },
+        "resetCount": 0,
+        "runtime": {
+          "containerSize": [
+            756,
+            718
+          ],
+          "modelOpacity": 1,
+          "modelPosition": [
+            378,
+            373.36
+          ],
+          "modelScale": [
+            0.264224,
+            0.264224
+          ],
+          "modelPivot": [
+            1000,
+            1250
+          ],
+          "internalTransform": {
+            "a": 1,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "tx": 0,
+            "ty": 0
+          },
+          "firstHitCenter": [
+            377.96460133789066,
+            191.92135933203124
+          ],
+          "hasDrawn": true,
+          "texturesValid": [
+            true,
+            true
+          ],
+          "tickerStarted": true
+        }
+      }
+    },
+    "after": {
+      "bitmap": [
+        756,
+        718
+      ],
+      "css": [
+        756,
+        718
+      ],
+      "fit": {
+        "container": [
+          756,
+          718
+        ],
+        "original": [
+          2000,
+          2500
+        ],
+        "scale": 0.264224,
+        "position": [
+          378,
+          373.36
+        ],
+        "rendered": [
+          528.448,
+          660.5600000000001
+        ],
+        "bounds": [
+          113.77600000000001,
+          43.079999999999984,
+          528.4479999999999,
+          660.5600000000002
+        ],
+        "visible": true,
+        "renderable": true,
+        "alpha": 1,
+        "worldAlpha": 1
+      },
+      "hitAreas": [
+        {
+          "id": "D_PSD.00",
+          "name": "头",
+          "index": 122,
+          "drawableExists": true,
+          "bounds": {
+            "x": 746.4027099609375,
+            "y": 304.02569580078125,
+            "width": 506.9266357421875,
+            "height": 518.5787353515625
+          },
+          "centerCanvas": [
+            377.96460133789066,
+            191.92135933203124
+          ]
+        },
+        {
+          "id": "D_PSD3.06",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.09",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.59",
+          "name": "双臂",
+          "index": 154,
+          "drawableExists": true,
+          "bounds": {
+            "x": 487.1512145996094,
+            "y": 1521.8621826171875,
+            "width": 257.3713073730469,
+            "height": 568.9783935546875
+          },
+          "centerCanvas": [
+            276.4948806860352,
+            520.3613868691407
+          ]
+        },
+        {
+          "id": "D_PSD1.61",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.07",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD3.16",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.60",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.101",
+          "name": "双臂",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.62",
+          "name": "身体",
+          "index": 230,
+          "drawableExists": true,
+          "bounds": {
+            "x": 734.97412109375,
+            "y": 942.1966552734375,
+            "width": 531.5860595703125,
+            "height": 330.10205078125
+          },
+          "centerCanvas": [
+            378.20269967382814,
+            335.64141117578123
+          ]
+        },
+        {
+          "id": "D_PSD4.12",
+          "name": "身体",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        },
+        {
+          "id": "D_PSD1.64",
+          "name": "身体",
+          "index": 172,
+          "drawableExists": true,
+          "bounds": {
+            "x": 1417.4056396484375,
+            "y": 2010.8201904296875,
+            "width": 166.5408935546875,
+            "height": 308.4395751953125
+          },
+          "centerCanvas": [
+            510.2906382597657,
+            615.1355231542968
+          ]
+        },
+        {
+          "id": "D_PSD5.10",
+          "name": "身体",
+          "index": -1,
+          "drawableExists": false,
+          "bounds": null,
+          "centerCanvas": null
+        }
+      ],
+      "pose": {
+        "baseline": {
+          "PARAM_POSITION_X": 0,
+          "PARAM_POSITION_Y": 0
+        },
+        "current": {
+          "PARAM_POSITION_X": 0,
+          "PARAM_POSITION_Y": 0
+        },
+        "resetCount": 48,
+        "runtime": {
+          "containerSize": [
+            756,
+            718
+          ],
+          "modelOpacity": 1,
+          "modelPosition": [
+            378,
+            373.36
+          ],
+          "modelScale": [
+            0.264224,
+            0.264224
+          ],
+          "modelPivot": [
+            1000,
+            1250
+          ],
+          "internalTransform": {
+            "a": 1,
+            "b": 0,
+            "c": 0,
+            "d": 1,
+            "tx": 0,
+            "ty": 0
+          },
+          "firstHitCenter": [
+            363.81524809375003,
+            195.3523887680664
+          ],
+          "hasDrawn": true,
+          "texturesValid": [
+            true,
+            true
+          ],
+          "tickerStarted": true
+        }
+      }
+    },
+    "imageStats": {
+      "width": 756,
+      "height": 718,
+      "visiblePixels": 70097,
+      "saturatedPixels": 29477,
+      "centroid": {
+        "x": 367.59879880736696,
+        "y": 379.86287572934646
+      }
+    },
+    "screenshotBytes": 392581
+  },
+  "grillMe": {
+    "scenarioA": "A：结构化意图 已接受；首段正文 已放行。",
+    "scenarioB": "B：冲突意图已由本地规则接受并降级，应看到 thinking 安全动作。"
+  },
+  "screenshot": "docs/models/anon-model-02.png",
+  "boundaries": {
+    "modelId": "anon-model-02",
+    "sourcePath": "live2d/chara/037_live_event_277_sr",
+    "sourceFact": "Bestdori 公开资源索引与 buildData 声明可复核；原始字节保存在 Git 忽略目录。",
+    "auditState": "private_runtime_experiment",
+    "localRuntimeAllowed": "user-directed-private-experiment",
+    "formalAgentAsset": "blocked-no-rights-chain",
+    "repackaging": "blocked-no-redistribution-permission",
+    "redistribution": "blocked-no-redistribution-permission",
+    "suspiciousExecutables": [],
+    "encryptedOrObfuscated": false,
+    "externalRuntimeReferences": [],
+    "rawResourcesModified": false,
+    "runtimeArchiveDerivedByCopyOnly": true
+  }
+}

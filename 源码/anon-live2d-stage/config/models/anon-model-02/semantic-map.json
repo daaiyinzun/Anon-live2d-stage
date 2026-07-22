@@ -1,0 +1,1362 @@
+{
+  "schemaVersion": "anon.semantic-action-map/v2",
+  "modelId": "anon-model-02",
+  "generatedAt": "2026-07-19T09:08:40.953Z",
+  "safeFallback": "anon_safe_fallback",
+  "standardSemantics": {
+    "anon_listen": {
+      "motionId": "serious01",
+      "expressionId": "serious01",
+      "confidence": "candidate",
+      "actualMotionId": "serious01",
+      "actualExpressionId": "serious01",
+      "degraded": false
+    },
+    "anon_think": {
+      "motionId": "thinking02",
+      "expressionId": "thinking02",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "thinking02",
+      "actualExpressionId": "thinking02",
+      "degraded": false
+    },
+    "anon_nod": {
+      "motionId": "nf01",
+      "expressionId": "default",
+      "confidence": "candidate-needs-visual-review",
+      "actualMotionId": "nf01",
+      "actualExpressionId": "default",
+      "degraded": false
+    },
+    "anon_happy_small": {
+      "motionId": "smile02",
+      "expressionId": "smile02",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "smile02",
+      "actualExpressionId": "smile02",
+      "degraded": false
+    },
+    "anon_smug_small": {
+      "motionId": "kime01",
+      "expressionId": "kime01",
+      "confidence": "candidate",
+      "actualMotionId": "kime01",
+      "actualExpressionId": "kime01",
+      "degraded": false
+    },
+    "anon_shy_avoid": {
+      "motionId": "shame02",
+      "expressionId": "shame02",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "shame02",
+      "actualExpressionId": "shame02",
+      "degraded": false
+    },
+    "anon_surprised": {
+      "motionId": "surprised01",
+      "expressionId": "surprised01",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "surprised01",
+      "actualExpressionId": "surprised01",
+      "degraded": false
+    },
+    "anon_sad_close": {
+      "motionId": "sad02",
+      "expressionId": "sad02",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "sad02",
+      "actualExpressionId": "sad02",
+      "degraded": false
+    },
+    "anon_tease_light": {
+      "motionId": "serious02",
+      "expressionId": "serious02",
+      "confidence": "candidate-needs-visual-review",
+      "actualMotionId": "serious02",
+      "actualExpressionId": "serious02",
+      "degraded": false
+    },
+    "anon_celebrate": {
+      "motionId": "kandou02",
+      "expressionId": "kandou02",
+      "confidence": "candidate",
+      "actualMotionId": "kandou02",
+      "actualExpressionId": "kandou02",
+      "degraded": false
+    },
+    "anon_idle_sway": {
+      "motionId": "idle01",
+      "expressionId": "idle01",
+      "confidence": "candidate-filename-aligned",
+      "actualMotionId": "idle01",
+      "actualExpressionId": "idle01",
+      "degraded": false
+    },
+    "anon_safe_fallback": {
+      "motionId": "idle01",
+      "expressionId": "default",
+      "confidence": "confirmed-safe-default",
+      "actualMotionId": "idle01",
+      "actualExpressionId": "default",
+      "degraded": false
+    }
+  },
+  "actions": [
+    {
+      "id": "angry01",
+      "label": "angry01",
+      "motionGroup": "angry01",
+      "motionFile": "angry01.mtn",
+      "expressionId": "angry01",
+      "expressionFile": "angry01.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry01.mtn",
+        "angry01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "angry02",
+      "label": "angry02",
+      "motionGroup": "angry02",
+      "motionFile": "angry02.mtn",
+      "expressionId": "angry02",
+      "expressionFile": "angry02.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry02.mtn",
+        "angry02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "angry03",
+      "label": "angry03",
+      "motionGroup": "angry03",
+      "motionFile": "angry03.mtn",
+      "expressionId": "angry03",
+      "expressionFile": "angry03.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry03.mtn",
+        "angry03"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "angry04",
+      "label": "angry04",
+      "motionGroup": "angry04",
+      "motionFile": "angry04.mtn",
+      "expressionId": "angry04",
+      "expressionFile": "angry04.exp.json",
+      "mood": "angry",
+      "intensity": 0.85,
+      "tags": [
+        "angry",
+        "negative",
+        "high-arousal"
+      ],
+      "aliases": [
+        "angry04.mtn",
+        "angry04"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "bye01",
+      "label": "bye01",
+      "motionGroup": "bye01",
+      "motionFile": "bye01.mtn",
+      "expressionId": "bye01",
+      "expressionFile": "bye01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "bye01.mtn",
+        "bye01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "cry01",
+      "label": "cry01",
+      "motionGroup": "cry01",
+      "motionFile": "cry01.mtn",
+      "expressionId": "cry01",
+      "expressionFile": "cry01.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "cry",
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "cry01.mtn",
+        "cry01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [
+        "celebrate",
+        "victory"
+      ],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "cry02",
+      "label": "cry02",
+      "motionGroup": "cry02",
+      "motionFile": "cry02.mtn",
+      "expressionId": "cry02",
+      "expressionFile": "cry02.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "cry",
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "cry02.mtn",
+        "cry02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [
+        "celebrate",
+        "victory"
+      ],
+      "durationMs": 5000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "idle01",
+      "label": "idle01",
+      "motionGroup": "idle01",
+      "motionFile": "idle01.mtn",
+      "expressionId": "idle01",
+      "expressionFile": "idle01.exp.json",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "idle01.mtn",
+        "idle01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": true,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "kandou01",
+      "label": "kandou01",
+      "motionGroup": "kandou01",
+      "motionFile": "kandou01.mtn",
+      "expressionId": "kandou01",
+      "expressionFile": "kandou01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kandou01.mtn",
+        "kandou01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "kandou02",
+      "label": "kandou02",
+      "motionGroup": "kandou02",
+      "motionFile": "kandou02.mtn",
+      "expressionId": "kandou02",
+      "expressionFile": "kandou02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kandou02.mtn",
+        "kandou02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "kime01",
+      "label": "kime01",
+      "motionGroup": "kime01",
+      "motionFile": "kime01.mtn",
+      "expressionId": "kime01",
+      "expressionFile": "kime01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kime01.mtn",
+        "kime01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "kime02",
+      "label": "kime02",
+      "motionGroup": "kime02",
+      "motionFile": "kime02.mtn",
+      "expressionId": "kime02",
+      "expressionFile": "kime02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "kime02.mtn",
+        "kime02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf01",
+      "label": "nf01",
+      "motionGroup": "nf01",
+      "motionFile": "nf01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf01.mtn",
+        "nf01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf02",
+      "label": "nf02",
+      "motionGroup": "nf02",
+      "motionFile": "nf02.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf02.mtn",
+        "nf02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf03",
+      "label": "nf03",
+      "motionGroup": "nf03",
+      "motionFile": "nf03.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf03.mtn",
+        "nf03"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf04",
+      "label": "nf04",
+      "motionGroup": "nf04",
+      "motionFile": "nf04.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf04.mtn",
+        "nf04"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf05",
+      "label": "nf05",
+      "motionGroup": "nf05",
+      "motionFile": "nf05.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf05.mtn",
+        "nf05"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf_left01",
+      "label": "nf_left01",
+      "motionGroup": "nf_left01",
+      "motionFile": "nf_left01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf_left01.mtn",
+        "nf_left01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nf_right01",
+      "label": "nf_right01",
+      "motionGroup": "nf_right01",
+      "motionFile": "nf_right01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nf_right01.mtn",
+        "nf_right01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf01",
+      "label": "nnf01",
+      "motionGroup": "nnf01",
+      "motionFile": "nnf01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf01.mtn",
+        "nnf01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf02",
+      "label": "nnf02",
+      "motionGroup": "nnf02",
+      "motionFile": "nnf02.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf02.mtn",
+        "nnf02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 5500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf03",
+      "label": "nnf03",
+      "motionGroup": "nnf03",
+      "motionFile": "nnf03.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf03.mtn",
+        "nnf03"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6967,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf04",
+      "label": "nnf04",
+      "motionGroup": "nnf04",
+      "motionFile": "nnf04.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf04.mtn",
+        "nnf04"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf05",
+      "label": "nnf05",
+      "motionGroup": "nnf05",
+      "motionFile": "nnf05.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf05.mtn",
+        "nnf05"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf_left01",
+      "label": "nnf_left01",
+      "motionGroup": "nnf_left01",
+      "motionFile": "nnf_left01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf_left01.mtn",
+        "nnf_left01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "nnf_right01",
+      "label": "nnf_right01",
+      "motionGroup": "nnf_right01",
+      "motionFile": "nnf_right01.mtn",
+      "mood": "neutral",
+      "intensity": 0.2,
+      "tags": [
+        "neutral",
+        "idle"
+      ],
+      "aliases": [
+        "nnf_right01.mtn",
+        "nnf_right01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "sad01",
+      "label": "sad01",
+      "motionGroup": "sad01",
+      "motionFile": "sad01.mtn",
+      "expressionId": "sad01",
+      "expressionFile": "sad01.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "sad01.mtn",
+        "sad01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "sad02",
+      "label": "sad02",
+      "motionGroup": "sad02",
+      "motionFile": "sad02.mtn",
+      "expressionId": "sad02",
+      "expressionFile": "sad02.exp.json",
+      "mood": "sad",
+      "intensity": 0.65,
+      "tags": [
+        "sad",
+        "negative"
+      ],
+      "aliases": [
+        "sad02.mtn",
+        "sad02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "serious01",
+      "label": "serious01",
+      "motionGroup": "serious01",
+      "motionFile": "serious01.mtn",
+      "expressionId": "serious01",
+      "expressionFile": "serious01.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "serious",
+        "thinking"
+      ],
+      "aliases": [
+        "serious01.mtn",
+        "serious01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "serious02",
+      "label": "serious02",
+      "motionGroup": "serious02",
+      "motionFile": "serious02.mtn",
+      "expressionId": "serious02",
+      "expressionFile": "serious02.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "serious",
+        "thinking"
+      ],
+      "aliases": [
+        "serious02.mtn",
+        "serious02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "shame01",
+      "label": "shame01",
+      "motionGroup": "shame01",
+      "motionFile": "shame01.mtn",
+      "expressionId": "shame01",
+      "expressionFile": "shame01.exp.json",
+      "mood": "shy",
+      "intensity": 0.65,
+      "tags": [
+        "shy",
+        "bashful"
+      ],
+      "aliases": [
+        "shame01.mtn",
+        "shame01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "shame02",
+      "label": "shame02",
+      "motionGroup": "shame02",
+      "motionFile": "shame02.mtn",
+      "expressionId": "shame02",
+      "expressionFile": "shame02.exp.json",
+      "mood": "shy",
+      "intensity": 0.65,
+      "tags": [
+        "shy",
+        "bashful"
+      ],
+      "aliases": [
+        "shame02.mtn",
+        "shame02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "smile01",
+      "label": "smile01",
+      "motionGroup": "smile01",
+      "motionFile": "smile01.mtn",
+      "expressionId": "smile01",
+      "expressionFile": "smile01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile01.mtn",
+        "smile01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 8000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "smile02",
+      "label": "smile02",
+      "motionGroup": "smile02",
+      "motionFile": "smile02.mtn",
+      "expressionId": "smile02",
+      "expressionFile": "smile02.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile02.mtn",
+        "smile02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 6500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "smile03",
+      "label": "smile03",
+      "motionGroup": "smile03",
+      "motionFile": "smile03.mtn",
+      "expressionId": "smile03",
+      "expressionFile": "smile03.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile03.mtn",
+        "smile03"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "smile04",
+      "label": "smile04",
+      "motionGroup": "smile04",
+      "motionFile": "smile04.mtn",
+      "expressionId": "smile04",
+      "expressionFile": "smile04.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive"
+      ],
+      "aliases": [
+        "smile04.mtn",
+        "smile04"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "surprised01",
+      "label": "surprised01",
+      "motionGroup": "surprised01",
+      "motionFile": "surprised01.mtn",
+      "expressionId": "surprised01",
+      "expressionFile": "surprised01.exp.json",
+      "mood": "surprised",
+      "intensity": 0.85,
+      "tags": [
+        "surprised",
+        "high-arousal"
+      ],
+      "aliases": [
+        "surprised01.mtn",
+        "surprised01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "thinking01",
+      "label": "thinking01",
+      "motionGroup": "thinking01",
+      "motionFile": "thinking01.mtn",
+      "expressionId": "thinking01",
+      "expressionFile": "thinking01.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking01.mtn",
+        "thinking01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 10000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "thinking02",
+      "label": "thinking02",
+      "motionGroup": "thinking02",
+      "motionFile": "thinking02.mtn",
+      "expressionId": "thinking02",
+      "expressionFile": "thinking02.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking02.mtn",
+        "thinking02"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 10000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "thinking03",
+      "label": "thinking03",
+      "motionGroup": "thinking03",
+      "motionFile": "thinking03.mtn",
+      "expressionId": "thinking03",
+      "expressionFile": "thinking03.exp.json",
+      "mood": "thinking",
+      "intensity": 0.65,
+      "tags": [
+        "thinking",
+        "deliberate"
+      ],
+      "aliases": [
+        "thinking03.mtn",
+        "thinking03"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 9000,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    },
+    {
+      "id": "wink01",
+      "label": "wink01",
+      "motionGroup": "wink01",
+      "motionFile": "wink01.mtn",
+      "expressionId": "wink01",
+      "expressionFile": "wink01.exp.json",
+      "mood": "happy",
+      "intensity": 0.65,
+      "tags": [
+        "happy",
+        "positive",
+        "cadence"
+      ],
+      "aliases": [
+        "wink01.mtn",
+        "wink01"
+      ],
+      "channels": [
+        "head",
+        "eyes",
+        "brows",
+        "mouth",
+        "arms",
+        "body"
+      ],
+      "forbiddenTags": [],
+      "durationMs": 7500,
+      "loop": false,
+      "interruptible": true,
+      "automaticAllowed": true
+    }
+  ]
+}

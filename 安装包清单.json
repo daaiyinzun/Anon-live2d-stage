@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-07-22T16:05:26.093Z",
+  "version": "0.2.0",
+  "releaseId": "anon-live2d-four-regions-2026-07-22",
+  "launcher": {
+    "filename": "爱音Live2D.exe",
+    "bytes": 9216,
+    "sha256": "EFAD2D1A24AA4E5333427D2D6D09BB89A1B20ECDF89046D1A84028896C2C9240"
+  },
+  "files": 123,
+  "sourceContainsPrivateModelBytes": false,
+  "runtimeCopiesRawModelResources": false,
+  "privateRuntimeReferencesOnly": true,
+  "managedUpdateContract": "managed-files.json",
+  "requiredHealth": {
+    "url": "http://127.0.0.1:4178/api/health",
+    "models": 4,
+    "hitAreas": [
+      "头",
+      "双臂",
+      "上半身",
+      "下半身"
+    ]
+  }
+}
