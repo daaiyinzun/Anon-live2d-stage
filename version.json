@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "project": "anon-live2d-stage",
+  "version": "0.2.0",
+  "releaseId": "anon-live2d-four-regions-2026-07-22",
+  "releaseDate": "2026-07-22",
+  "repository": "daaiyinzun/Anon-live2d-stage",
+  "sourceDirectory": "源码/anon-live2d-stage",
+  "updateContractVersion": 1
+}

@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-07-22T16:04:42.008Z",
+  "packages": [
+    {
+      "kind": "code_only",
+      "filename": "anon-live2d-stage-code-only.zip",
+      "bytes": 397320,
+      "files": 79,
+      "sha256": "7E918781B3AC3CF5BFB8EBA74425973CE93EF70D4F98CE2E7894303D3275478D"
+    },
+    {
+      "kind": "private_preview",
+      "filename": "anon-live2d-stage-private-preview.zip",
+      "bytes": 413577,
+      "files": 89,
+      "sha256": "0C1C6AAADB955712C464608AF4BDB5DDD18AB3772CB17B860A52FA0F49D41E02"
+    }
+  ],
+  "exclusions": {
+    "code_only": [
+      "assets-private",
+      "model-derived screenshots",
+      "post-package manifests",
+      "node_modules",
+      "raw Live2D resources",
+      "Cubism Core"
+    ],
+    "private_preview": [
+      "model-derived screenshots",
+      "assets-private/models/*/raw",
+      "assets-private/models/*/runtime",
+      "post-package manifests",
+      "node_modules",
+      "raw Live2D resources",
+      "Cubism Core"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "modelId": "anon-model-03",
+  "sourcePath": "live2d/chara/037_live_event_253_ur",
+  "sourceFact": "Bestdori 公开资源索引与 buildData 声明可复核；原始字节保存在 Git 忽略目录。",
+  "auditState": "private_runtime_experiment",
+  "localRuntimeAllowed": "user-directed-private-experiment",
+  "formalAgentAsset": "blocked-no-rights-chain",
+  "repackaging": "blocked-no-redistribution-permission",
+  "redistribution": "blocked-no-redistribution-permission",
+  "suspiciousExecutables": [],
+  "encryptedOrObfuscated": false,
+  "externalRuntimeReferences": [],
+  "rawResourcesModified": false,
+  "runtimeArchiveDerivedByCopyOnly": true
+}

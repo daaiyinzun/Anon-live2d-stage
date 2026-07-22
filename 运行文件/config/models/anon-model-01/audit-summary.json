@@ -1,0 +1,9 @@
+{
+  "modelId": "anon-model-01",
+  "sourcePath": "existing-user-private-model",
+  "sourceFact": "沿用既有独立审计；43 个动作、28 个表情、13 个点击 ArtMesh。",
+  "auditState": "private_runtime_experiment",
+  "formalAgentAsset": "blocked-no-rights-chain",
+  "repackaging": "blocked-no-redistribution-permission",
+  "redistribution": "blocked-no-redistribution-permission"
+}

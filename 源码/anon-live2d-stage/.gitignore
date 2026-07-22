@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+.package-staging/
+.desktop-staging/
+assets-private/
+docs/preview.png
+docs/model-render.png
+docs/model-selector.png
+docs/models/
+docs/acceptance-raw.json
+*.zip

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "anon.hit-areas/v1",
+  "strategy": "drawable-union-with-normalized-fallback",
+  "priority": [
+    "头",
+    "双臂",
+    "上半身",
+    "下半身"
+  ],
+  "areas": [
+    {
+      "name": "头",
+      "ids": [
+        "D_PSD.00"
+      ],
+      "priority": 30
+    },
+    {
+      "name": "双臂",
+      "ids": [
+        "D_PSD3.06",
+        "D_PSD3.09",
+        "D_PSD1.59",
+        "D_PSD1.61",
+        "D_PSD3.07",
+        "D_PSD3.16",
+        "D_PSD1.60",
+        "D_PSD1.101"
+      ],
+      "priority": 20
+    },
+    {
+      "name": "上半身",
+      "ids": [],
+      "priority": 10
+    },
+    {
+      "name": "下半身",
+      "ids": [],
+      "priority": 5
+    }
+  ],
+  "normalizedFallback": {
+    "headMaxY": 0.39,
+    "armLeftMaxX": 0.34,
+    "armRightMinX": 0.66,
+    "bodyMinX": 0.34,
+    "bodyMaxX": 0.66,
+    "bodySplitY": 0.64
+  },
+  "overlapPolicy": "highest-priority-only",
+  "modelId": "anon-model-02"
+}

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>千早爱音 Live2D 舞台 · 私有验收预览</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">ANON LIVE2D STAGE / PRIVATE ACCEPTANCE</p>
+        <h1>千早爱音 · 语义表演舞台</h1>
+      </div>
+      <div class="status-row">
+        <span id="model-status" class="status-pill pending">模型连接中</span>
+        <button id="model-selector-toggle" class="status-pill selector-toggle" type="button">切换模型</button>
+        <span class="status-pill private">私有本机引用</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="stage-card">
+        <div class="stage-glow"></div>
+        <div id="live2d-stage" class="live2d-stage" aria-live="polite"></div>
+        <div id="fallback-note" class="fallback-note" hidden>
+          <strong>舞台控制层仍在运行</strong>
+          <span>模型未加载时，场景与协议仍可验收。</span>
+        </div>
+        <div class="hit-controls" aria-label="点击区域人工触发">
+          <button data-hit="头">头部</button>
+          <button data-hit="双臂">双臂</button>
+          <button data-hit="上半身">上半身</button>
+          <button data-hit="下半身">下半身</button>
+        </div>
+        <div class="caption">单次只命中一个区域：头 &gt; 双臂 &gt; 上半身 / 下半身；身体分界为可见高度 64%</div>
+        <div id="model-selector" class="model-selector" hidden>
+          <div class="selector-heading"><strong>手动选择爱音模型</strong><span>只改变视觉载体，不改变人格、记忆或情绪</span></div>
+          <div id="model-grid" class="model-grid"></div>
+          <p id="switch-summary" class="switch-summary">尚未切换</p>
+        </div>
+      </section>
+
+      <aside class="side-column">
+        <section class="panel current-panel">
+          <div class="panel-heading">
+            <div><span class="panel-index">01</span><h2>当前状态</h2></div>
+            <div class="panel-actions">
+              <button id="manual-lock" class="mini-button">锁定</button>
+              <button id="stop-action" class="mini-button danger">停止</button>
+            </div>
+          </div>
+          <div id="current-summary" class="current-summary"></div>
+          <pre id="current-json" class="code-panel"></pre>
+        </section>
+
+        <section class="panel diagnostics-panel">
+          <div class="panel-heading">
+            <div><span class="panel-index">02</span><h2>诊断事件</h2></div>
+            <button id="clear-diagnostics" class="mini-button">清空</button>
+          </div>
+          <ol id="diagnostic-log" class="diagnostic-log"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <section class="model-management-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FOUR MODEL REGISTRY / ATOMIC SWITCH</p>
+          <h2>四模型管理与能力档案</h2>
+        </div>
+        <button id="batch-switch" class="mini-button">批量切换 1→2→3→4→1</button>
+      </div>
+      <div class="model-management-grid">
+        <div id="active-model-summary" class="model-summary-card"></div>
+        <div class="model-detail-columns">
+          <section><h3>资源与能力</h3><pre id="model-capabilities" class="code-panel detail-code"></pre></section>
+          <section><h3>点击与审计</h3><pre id="model-audit" class="code-panel detail-code"></pre></section>
+          <section><h3>表情库</h3><div id="expression-list" class="expression-list"></div></section>
+        </div>
+      </div>
+    </section>
+
+    <section class="scenario-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">GRILL ME ACCEPTANCE MATRIX</p>
+          <h2>A–I 场景验收</h2>
+        </div>
+        <p id="scenario-result">请选择一个场景；结果会同时出现在诊断面板。</p>
+      </div>
+      <div id="scenario-grid" class="scenario-grid">
+        <button data-scenario="A"><b>A</b><span>两阶段响应</span><small>先听/想，再接受结构化意图，最后放行正文</small></button>
+        <button data-scenario="B"><b>B</b><span>语义冲突</span><small>哭泣 + 庆祝固定降级为安全思考</small></button>
+        <button data-scenario="C"><b>C</b><span>高优先级抢占</span><small>高优先动作抢占普通动作</small></button>
+        <button data-scenario="D"><b>D</b><span>最新请求覆盖</span><small>阻塞期间只保留最后一个普通请求</small></button>
+        <button data-scenario="E"><b>E</b><span>三轮节奏</span><small>约三轮安静对话后插入一次细微表演</small></button>
+        <button data-scenario="F"><b>F</b><span>可中断待机</span><small>演示约两分钟规则使用的 idle 动作</small></button>
+        <button data-scenario="G"><b>G</b><span>表情回基线</span><small>临时表情约 30 秒后回到当前心境</small></button>
+        <button data-scenario="H"><b>H</b><span>可见性暂停</span><small>隐藏期间不追赶过期动作</small></button>
+        <button data-scenario="I"><b>I</b><span>四类点击</span><small>头 / 双臂 / 上半身 / 下半身分别触发</small></button>
+      </div>
+    </section>
+
+    <section class="library-section">
+      <div class="section-heading library-heading">
+        <div>
+          <p id="library-eyebrow" class="eyebrow">MODEL-SPECIFIC ACTION ARCHIVE</p>
+          <h2>动作库</h2>
+        </div>
+        <input id="action-search" type="search" placeholder="搜索名称、文件名或语义标签" />
+      </div>
+      <div id="library-stats" class="library-stats"></div>
+      <div id="action-list" class="action-list"></div>
+    </section>
+
+    <footer>
+      <p>模型与旧版 Cubism 运行库仅用于本机私有技术预览；本页面不表示获得正式集成或再分发授权。</p>
+    </footer>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

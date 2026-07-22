@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "description": "定义一键更新必须同步的完整交付面，以及必须保留且不得发布的本机私有文件。",
+  "requiredFiles": [
+    "README.md",
+    "CHANGELOG.md",
+    "UPDATE_CONTRACT.md",
+    "version.json",
+    "managed-files.json",
+    "更新爱音Live2D.cmd",
+    "检查版本.cmd",
+    "tools/check-version.ps1",
+    "tools/update-all.ps1",
+    "tools/audit-public-tree.ps1",
+    "爱音Live2D.exe",
+    "使用说明.md",
+    "安装包清单.json",
+    "源码/anon-live2d-stage/package.json",
+    "源码/anon-live2d-stage/README.md",
+    "源码/anon-live2d-stage/runtime-version.json",
+    "验收结果/current-output.json",
+    "交付包/anon-live2d-stage-code-only.zip"
+  ],
+  "managedDirectories": [
+    {
+      "path": "源码/anon-live2d-stage",
+      "mode": "git-source",
+      "note": "由 Git 更新；构建器不得删除该目录或其中的未追踪私有配置。"
+    },
+    {
+      "path": "运行文件",
+      "mode": "generated-replace",
+      "note": "由桌面打包器整体重建；私有注册表从被 Git 忽略的源码配置重新注入。"
+    },
+    {
+      "path": "验收结果",
+      "mode": "generated-replace",
+      "note": "与当前源码和浏览器验收结果同步。"
+    },
+    {
+      "path": "交付包",
+      "mode": "generated-replace",
+      "note": "公开代码包可发布，private-preview 仅本机保留。"
+    }
+  ],
+  "preserveLocal": [
+    "源码/anon-live2d-stage/assets-private/**",
+    "运行文件/assets-private/**",
+    "运行文件/docs/models/**",
+    "交付包/*private-preview*.zip",
+    "../爱音Live2D.lnk"
+  ],
+  "neverPublish": [
+    "**/*.moc",
+    "**/*.moc3",
+    "**/*.mtn",
+    "**/*.exp.json",
+    "**/assets-private/**",
+    "**/docs/models/**",
+    "**/*private-preview*.zip",
+    "**/*.lnk",
+    "本机绝对路径注册表",
+    "模型派生截图",
+    "Cubism Core 二进制"
+  ]
+}
